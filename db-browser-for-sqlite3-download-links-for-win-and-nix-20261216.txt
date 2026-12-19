@@ -1,0 +1,16 @@
+filename: /home/gregor.redelonghi/majstaf/_NERAZPOREJENO/__DANES__/db-browser-for-sqlite3-download-links-for-win-and-nix-20261216.txt
+
+DB Browser fo SQLite3:
+https://sqlitebrowser.org/blog/version-3-13-1-released/
+
+Windows (zip):
+ * DB.Browser.for.SQLite-v3.13.1-win64.zip - .zip (no installer) for Win64
+    https://github.com/sqlitebrowser/sqlitebrowser/releases/download/v3.13.1/DB.Browser.for.SQLite-v3.13.1-win64.zip
+
+Linux (AppImage):
+ * DB.Browser.for.SQLite-v3.13.1-x86.64-v2.AppImage - AppImage for Linux
+   https://github.com/sqlitebrowser/sqlitebrowser/releases/download/v3.13.1/DB.Browser.for.SQLite-v3.13.1-x86.64-v2.AppImage
+
+
+---
+
